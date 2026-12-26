@@ -272,6 +272,34 @@ export const INITIAL_PRODUCTS = [
     dimensions: '24 cm x 7 cm',
     features: ['100% hecho a mano por Nelly', 'Diseño angosto compacto', 'Correa lateral práctica', 'Cierre reforzado'],
   },
+  {
+    code: 'C9',
+    categoryId: 'estuches-de-maquillaje',
+    title: 'Portamaquillaje Estampado angosto',
+    description: '¡Hice este neceser de maquillaje con tela decorada, frente transparente con bies rosa pastel y dije corazón en el cierre para acompañarte todos los días! Lo creé a mano con correa lateral práctica. Mide 24 cm de ancho por 7 cm de alto, el tamaño ideal para tu cartera o para hacer un regalo hermoso.',
+    shortDescription: 'Neceser artesanal estampado con visor cristal, bies rosa pastel, dije corazón y correa lateral.',
+    stock: true,
+    rating: 5.0,
+    reviewsCount: 8,
+    soldCount: 11,
+    badge: 'NUEVO',
+    priceRetailOriginal: 9500,
+    priceRetail: 8000,
+    wholesaleTiers: {
+      tier3: { units: 3, total: 21600, unitPrice: 7200, label: '3 unidades' },
+      tier10: { units: 10, total: 68000, unitPrice: 6800, label: '10 unidades' },
+      souvenir20: { units: 20, total: 128000, unitPrice: 6400, label: 'Souvenir 20 unidades' },
+      souvenir30: { units: 30, total: 180000, unitPrice: 6000, label: 'Souvenir 30 unidades' },
+      souvenirPlus: { units: 'más de 30', total: 'Cotizar', unitPrice: 'A convenir', label: 'Souvenir más de 30 unidades' },
+    },
+    images: [
+      '/products/C9/cover.jpg',
+      '/products/C9/photo-1.jpg',
+    ],
+    video: null,
+    dimensions: '24 cm x 7 cm',
+    features: ['100% hecho a mano por Nelly', 'Visor transparente con bies rosa pastel', 'Cierre con dije corazón', 'Correa lateral práctica'],
+  },
 
   // --- Bolsos diarios ---
   {
