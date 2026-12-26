@@ -30,6 +30,13 @@ function formatSheetTitle(rawTitle, categoryId, localMatch) {
     cleaned = `Portataza ${cleaned}`;
   }
 
+  if (
+    categoryId === 'estuches-de-maquillaje' &&
+    !/portamaquillaje|neceser|estuche/i.test(cleaned)
+  ) {
+    cleaned = `Portamaquillaje ${cleaned}`;
+  }
+
   return cleaned || localMatch?.title || String(rawTitle || '');
 }
 
@@ -48,7 +55,11 @@ function formatSheetDescription(rawDesc, categoryId, code, localMatch) {
     return localMatch.description;
   }
 
-  if (String(code || '').toUpperCase() === 'A3' && /bolso con bolsillo/i.test(cleaned) && localMatch?.description) {
+  if (
+    ['A3', 'A5', 'A6'].includes(String(code || '').toUpperCase()) &&
+    /bolso con bolsillo/i.test(cleaned) &&
+    localMatch?.description
+  ) {
     return localMatch.description;
   }
 
