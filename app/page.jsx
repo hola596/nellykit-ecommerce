@@ -56,7 +56,7 @@ function formatSheetDescription(rawDesc, categoryId, code, localMatch) {
   }
 
   if (
-    ['A3', 'A5', 'A6'].includes(String(code || '').toUpperCase()) &&
+    ['A3', 'A5', 'A6', 'A7'].includes(String(code || '').toUpperCase()) &&
     /bolso con bolsillo/i.test(cleaned) &&
     localMatch?.description
   ) {
